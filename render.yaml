@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: muzekit-react-video-editor
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: MUZEKIT_SECRET_KEY
+        sync: false

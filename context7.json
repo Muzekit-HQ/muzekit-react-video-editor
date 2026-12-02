@@ -1,0 +1,17 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Muzekit React Video Editor",
+  "description": "React video editor starter: let users edit video templates in your app with Muzekit's white-label editor, then export MP4.",
+  "excludeFolders": [
+    ".github",
+    "node_modules",
+    "dist"
+  ],
+  "rules": [
+    "Open the session on the server: POST https://api.muzekit.com/v1/sessions with Authorization: Bearer MUZEKIT_SECRET_KEY, then return { client_secret } to the page.",
+    "Never expose the secret key in browser code, a public env variable, a URL or the repo.",
+    "Mount the editor with the SDK script https://editor.muzekit.com/sdk/v1.js and Muzekit.mount(element, { fetchClientSecret }).",
+    "Send your own stable user id in user.id; designs and uploads follow it.",
+    "Test keys work on localhost only; a deployed app needs a Live key and its domain under Allowed domains."
+  ]
+}
