@@ -12,6 +12,6 @@
     "Never expose the secret key in browser code, a public env variable, a URL or the repo.",
     "Mount the editor with the SDK script https://editor.muzekit.com/sdk/v1.js and Muzekit.mount(element, { fetchClientSecret }).",
     "Send your own stable user id in user.id; designs and uploads follow it.",
-    "Test keys work on localhost only; a deployed app needs a Live key and its domain under Allowed domains."
+    "Test keys open the editor on localhost and listed Test domains; a deployed app needs a Live key and its https origin under Live domains (dashboard, Custom Domains)."
   ]
 }
